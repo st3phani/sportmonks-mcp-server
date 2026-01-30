@@ -1,0 +1,26 @@
+node_modules/
+
+# Build output
+/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local env
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
+
+# Misc
+*.log
+
+# Test temp
+tests/.tmp/
+
+.codex/

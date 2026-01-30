@@ -1,0 +1,27 @@
+{
+  "name": "sportmonks-mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --import tsx/esm src/index.ts",
+    "start": "node --import tsx/esm src/index.ts",
+    "cli": "node --import tsx/esm src/cli.ts",
+    "test": "node --import tsx/esm --import ./src/env.ts --test tests/*.test.ts",
+    "test:integration": "node --import tsx/esm --import ./src/env.ts --test tests/integration/*.test.ts",
+    "generate:endpoints": "node scripts/generate-endpoint-map.mjs postman/API3.postman_collection.json endpoints",
+    "generate:meta": "node scripts/generate-endpoint-meta.mjs postman/API3.postman_collection.json endpoints/endpoint-meta.json",
+    "generate:docs": "node scripts/generate-endpoint-docs.mjs endpoints/endpoint-meta.json endpoints/endpoint-reference.md",
+    "generate:all": "npm run generate:endpoints && npm run generate:meta && npm run generate:docs",
+    "smoke": "node --import tsx/esm src/cli.ts tool sportmonks.health-check",
+    "validate:env": "node scripts/validate-env.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.0"
+  }
+}

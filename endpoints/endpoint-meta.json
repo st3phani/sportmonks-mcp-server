@@ -1,0 +1,2139 @@
+{
+  "generatedAt": "2026-01-30T14:07:17.375Z",
+  "source": "/Users/st3phan/Sites/Projects/AI/iTech/Codex/MCP_Sportmonks/MCP_Sportmonks/postman/API3.postman_collection.json",
+  "count": 164,
+  "endpoints": [
+    {
+      "name": "All Continents",
+      "method": "GET",
+      "path": "/:version/core/continents",
+      "folder": "Core / Continents",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Continents by ID",
+      "method": "GET",
+      "path": "/:version/core/continents/:continentId",
+      "folder": "Core / Continents",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Countries",
+      "method": "GET",
+      "path": "/:version/core/countries",
+      "folder": "Core / Countries",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Country by ID",
+      "method": "GET",
+      "path": "/:version/core/countries/:countryId",
+      "folder": "Core / Countries",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Countries by Search",
+      "method": "GET",
+      "path": "/:version/core/countries/search/:name",
+      "folder": "Core / Countries",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Regions",
+      "method": "GET",
+      "path": "/:version/core/regions",
+      "folder": "Core / Regions",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Region by ID",
+      "method": "GET",
+      "path": "/:version/core/regions/:regionId",
+      "folder": "Core / Regions",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Regions by Search",
+      "method": "GET",
+      "path": "/:version/core/regions/search/:name",
+      "folder": "Core / Regions",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Cities",
+      "method": "GET",
+      "path": "/:version/core/cities",
+      "folder": "Core / Cities",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "City by ID",
+      "method": "GET",
+      "path": "/:version/core/cities/:cityId",
+      "folder": "Core / Cities",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Cities by Search",
+      "method": "GET",
+      "path": "/:version/core/cities/search/:name",
+      "folder": "Core / Cities",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Types",
+      "method": "GET",
+      "path": "/:version/core/types",
+      "folder": "Core / Types",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Type by ID",
+      "method": "GET",
+      "path": "/:version/core/types/:typeId",
+      "folder": "Core / Types",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Type by Entity",
+      "method": "GET",
+      "path": "/:version/core/types/entities",
+      "folder": "Core / Types",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Entity Filters",
+      "method": "GET",
+      "path": "/:version/my/filters/entity",
+      "folder": "Core / Filters",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Supported Time Zones",
+      "method": "GET",
+      "path": "/:version/core/timezones",
+      "folder": "Core / Timezones",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Inplay",
+      "method": "GET",
+      "path": "/:version/:sport/livescores/inplay",
+      "folder": "Football / Livescores",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All",
+      "method": "GET",
+      "path": "/:version/:sport/livescores",
+      "folder": "Football / Livescores",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Latest Updated Livescores",
+      "method": "GET",
+      "path": "/:version/:sport/livescores/latest",
+      "folder": "Football / Livescores",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Fixtures",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Fixture by ID",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/:fixtureId",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Fixtures by Multiple IDs",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/multi/:fixtureIds",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Fixtures by Date",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/date/:date",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Fixtures by Date Range",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/between/:startDate/:endDate",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Fixtures by Date Range for Team",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/between/:startDate/:endDate/:teamId",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Fixtures by Head to Head",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/head-to-head/:firstTeam/:secondTeam",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Fixtures by Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/search/:name",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Upcoming Fixtures by Market ID",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/upcoming/markets/:marketId",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Upcoming Fixtures by TV Station ID",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/upcoming/tv-stations/:tvStationId",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Past Fixtures by TV Station ID",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/past/tv-stations/:tvStationId",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Latest Updated Fixtures",
+      "method": "GET",
+      "path": "/:version/:sport/fixtures/latest",
+      "folder": "Football / Fixtures",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All States",
+      "method": "GET",
+      "path": "/:version/:sport/states",
+      "folder": "Football / States",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "States by ID",
+      "method": "GET",
+      "path": "/:version/:sport/states/:stateId",
+      "folder": "Football / States",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Leagues",
+      "method": "GET",
+      "path": "/:version/:sport/leagues",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "League by ID",
+      "method": "GET",
+      "path": "/:version/:sport/leagues/:leagueId",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Leagues by Live",
+      "method": "GET",
+      "path": "/:version/:sport/leagues/live",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Leagues by Fixture Date",
+      "method": "GET",
+      "path": "/:version/:sport/leagues/date/:date",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Leagues by Country ID",
+      "method": "GET",
+      "path": "/:version/:sport/leagues/countries/:countryId",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Leagues Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/leagues/search/:name",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Leagues by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/leagues/teams/:teamId",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Current Leagues by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/leagues/teams/:teamId/current",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Shirts By League ID",
+      "method": "GET",
+      "path": "/:version/:sport/leagues/:leagueId/jerseys",
+      "folder": "Football / Leagues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Seasons",
+      "method": "GET",
+      "path": "/:version/:sport/seasons",
+      "folder": "Football / Seasons",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Seasons by ID",
+      "method": "GET",
+      "path": "/:version/:sport/seasons/:seasonId",
+      "folder": "Football / Seasons",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Seasons by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/seasons/teams/:teamId",
+      "folder": "Football / Seasons",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Seasons by Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/seasons/search/:name",
+      "folder": "Football / Seasons",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Season Statistics by Participant ID",
+      "method": "GET",
+      "path": "/:version/:sport/statistics/seasons/:participant/:participantId",
+      "folder": "Football / Statistics",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Stage Statistics by Stage ID",
+      "method": "GET",
+      "path": "/:version/:sport/statistics/stages/:stageId",
+      "folder": "Football / Statistics",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Round Statistics by ID",
+      "method": "GET",
+      "path": "/:version/:sport/statistics/rounds/:roundId",
+      "folder": "Football / Statistics",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Schedules by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/schedules/seasons/:seasonId",
+      "folder": "Football / Schedules",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Schedules by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/schedules/teams/:teamId",
+      "folder": "Football / Schedules",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Schedules by Season ID and Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/schedules/seasons/:seasonId/teams/:teamId",
+      "folder": "Football / Schedules",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Stages",
+      "method": "GET",
+      "path": "/:version/:sport/stages",
+      "folder": "Football / Stages",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Stage by ID",
+      "method": "GET",
+      "path": "/:version/:sport/stages/:stageId",
+      "folder": "Football / Stages",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Stages by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/stages/seasons/:seasonId",
+      "folder": "Football / Stages",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Stages by Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/stages/search/:name",
+      "folder": "Football / Stages",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Rounds",
+      "method": "GET",
+      "path": "/:version/:sport/rounds",
+      "folder": "Football / Rounds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Round by ID",
+      "method": "GET",
+      "path": "/:version/:sport/rounds/:roundId",
+      "folder": "Football / Rounds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Rounds by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/rounds/seasons/:seasonId",
+      "folder": "Football / Rounds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Rounds by Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/rounds/search/:name",
+      "folder": "Football / Rounds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Standings",
+      "method": "GET",
+      "path": "/:version/:sport/standings",
+      "folder": "Football / Standings",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Standings by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/standings/seasons/:seasonId",
+      "folder": "Football / Standings",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Standings by Round ID",
+      "method": "GET",
+      "path": "/:version/:sport/standings/rounds/:roundId",
+      "folder": "Football / Standings",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Standing Correction by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/standings/corrections/seasons/:seasonId",
+      "folder": "Football / Standings",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Live Standings by League ID",
+      "method": "GET",
+      "path": "/:version/:sport/standings/live/leagues/:leagueId",
+      "folder": "Football / Standings",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Topscorers by Stage ID",
+      "method": "GET",
+      "path": "/:version/:sport/topscorers/stages/:stageId",
+      "folder": "Football / Topscorers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Topscorers by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/topscorers/seasons/:seasonId",
+      "folder": "Football / Topscorers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Teams",
+      "method": "GET",
+      "path": "/:version/:sport/teams",
+      "folder": "Football / Teams",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Teams by ID",
+      "method": "GET",
+      "path": "/:version/:sport/teams/:teamId",
+      "folder": "Football / Teams",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Teams by Country ID",
+      "method": "GET",
+      "path": "/:version/:sport/teams/countries/:countryId",
+      "folder": "Football / Teams",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Teams by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/teams/seasons/:seasonId",
+      "folder": "Football / Teams",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Teams by Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/teams/search/:name",
+      "folder": "Football / Teams",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Players",
+      "method": "GET",
+      "path": "/:version/:sport/players",
+      "folder": "Football / Players",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Player by ID",
+      "method": "GET",
+      "path": "/:version/:sport/players/:playerId",
+      "folder": "Football / Players",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Players by Country ID",
+      "method": "GET",
+      "path": "/:version/:sport/players/countries/:countryId",
+      "folder": "Football / Players",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Players by Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/players/search/:name",
+      "folder": "Football / Players",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Last Updated Players",
+      "method": "GET",
+      "path": "/:version/:sport/players/latest",
+      "folder": "Football / Players",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Team Squad by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/squads/teams/:teamId",
+      "folder": "Football / Squads",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Extended Team Squad by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/squads/teams/:teamId/extended",
+      "folder": "Football / Squads",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Team Squad by Season and Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/squads/seasons/:seasonId/teams/:teamId",
+      "folder": "Football / Squads",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Coaches",
+      "method": "GET",
+      "path": "/:version/:sport/coaches",
+      "folder": "Football / Coaches",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Coach by ID",
+      "method": "GET",
+      "path": "/:version/:sport/coaches/:coachId",
+      "folder": "Football / Coaches",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Coaches by Country ID",
+      "method": "GET",
+      "path": "/:version/:sport/coaches/countries/:countryId",
+      "folder": "Football / Coaches",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Coaches Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/coaches/search/:name",
+      "folder": "Football / Coaches",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Last Updated Coaches",
+      "method": "GET",
+      "path": "/:version/:sport/coaches/latest",
+      "folder": "Football / Coaches",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Referees",
+      "method": "GET",
+      "path": "/:version/:sport/referees",
+      "folder": "Football / Referees",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Referee by ID",
+      "method": "GET",
+      "path": "/:version/:sport/referees/:refereeId",
+      "folder": "Football / Referees",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Referees by Country ID",
+      "method": "GET",
+      "path": "/:version/:sport/referees/countries/:countryId",
+      "folder": "Football / Referees",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Referees by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/referees/seasons/:seasonId",
+      "folder": "Football / Referees",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Referees Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/referees/search/:name",
+      "folder": "Football / Referees",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Transfers",
+      "method": "GET",
+      "path": "/:version/:sport/transfers",
+      "folder": "Football / Transfers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Transfers by ID",
+      "method": "GET",
+      "path": "/:version/:sport/transfers/:transferId",
+      "folder": "Football / Transfers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Latest Transfers",
+      "method": "GET",
+      "path": "/:version/:sport/transfers/latest",
+      "folder": "Football / Transfers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Transfers Between Date Range",
+      "method": "GET",
+      "path": "/:version/:sport/transfers/between/:startDate/:endDate",
+      "folder": "Football / Transfers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Transfers by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/transfers/teams/:teamId",
+      "folder": "Football / Transfers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Transfers by Player ID",
+      "method": "GET",
+      "path": "/:version/:sport/transfers/players/:playerId",
+      "folder": "Football / Transfers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Transfer Rumours",
+      "method": "GET",
+      "path": "/:version/:sport/transfer-rumours",
+      "folder": "Football / Transfer Rumours",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Transfer Rumours by ID",
+      "method": "GET",
+      "path": "/:version/:sport/transfer-rumours/:transferRumourId",
+      "folder": "Football / Transfer Rumours",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Transfers Rumours Between Date Range",
+      "method": "GET",
+      "path": "/:version/:sport/transfer-rumours/between/:startDate/:endDate",
+      "folder": "Football / Transfer Rumours",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Transfer Rumours by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/transfer-rumours/teams/:teamId",
+      "folder": "Football / Transfer Rumours",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Transfer Rumours by Player ID",
+      "method": "GET",
+      "path": "/:version/:sport/transfer-rumours/players/:playerId",
+      "folder": "Football / Transfer Rumours",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Venues",
+      "method": "GET",
+      "path": "/:version/:sport/venues",
+      "folder": "Football / Venues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Venue by ID",
+      "method": "GET",
+      "path": "/:version/:sport/venues/:venueId",
+      "folder": "Football / Venues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Venues by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/venues/seasons/:seasonId",
+      "folder": "Football / Venues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Venues by Search by Name",
+      "method": "GET",
+      "path": "/:version/:sport/venues/search/:name",
+      "folder": "Football / Venues",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All TV Stations",
+      "method": "GET",
+      "path": "/:version/:sport/tv-stations",
+      "folder": "Football / TV Stations",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "TV Stations by ID",
+      "method": "GET",
+      "path": "/:version/:sport/tv-stations/:tvStationId",
+      "folder": "Football / TV Stations",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "TV Stations by Fixture ID",
+      "method": "GET",
+      "path": "/:version/:sport/tv-stations/fixtures/:fixtureId",
+      "folder": "Football / TV Stations",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Expected by Team",
+      "method": "GET",
+      "path": "/:version/:sport/expected/fixtures",
+      "folder": "Football / Expected",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Expected by Player",
+      "method": "GET",
+      "path": "/:version/:sport/expected/lineups",
+      "folder": "Football / Expected",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Probabilities",
+      "method": "GET",
+      "path": "/:version/:sport/predictions/probabilities",
+      "folder": "Football / Predictions",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Predictability by League ID",
+      "method": "GET",
+      "path": "/:version/:sport/predictions/predictability/leagues/:leagueId",
+      "folder": "Football / Predictions",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Probabilities by Fixture ID",
+      "method": "GET",
+      "path": "/:version/:sport/predictions/probabilities/fixtures/:fixtureId",
+      "folder": "Football / Predictions",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Value Bets",
+      "method": "GET",
+      "path": "/:version/:sport/predictions/value-bets",
+      "folder": "Football / Predictions",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Value Bets by Fixture ID",
+      "method": "GET",
+      "path": "/:version/:sport/predictions/value-bets/fixtures/:fixtureId",
+      "folder": "Football / Predictions",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Pre-match News",
+      "method": "GET",
+      "path": "/:version/:sport/news/pre-match",
+      "folder": "Football / News",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Pre-match News by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/news/pre-match/seasons/:seasonId",
+      "folder": "Football / News",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Pre-match News for Upcoming Fixtures",
+      "method": "GET",
+      "path": "/:version/:sport/news/pre-match/upcoming",
+      "folder": "Football / News",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Post-match News",
+      "method": "GET",
+      "path": "/:version/:sport/news/post-match",
+      "folder": "Football / News",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Post-match News by Season ID",
+      "method": "GET",
+      "path": "/:version/:sport/news/post-match/seasons/:seasonId",
+      "folder": "Football / News",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Rivals",
+      "method": "GET",
+      "path": "/:version/:sport/rivals",
+      "folder": "Football / Rivals",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Rivals by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/rivals/teams/:teamId",
+      "folder": "Football / Rivals",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Commentaries",
+      "method": "GET",
+      "path": "/:version/:sport/commentaries",
+      "folder": "Football / Commentaries",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Commentaries by Fixture ID",
+      "method": "GET",
+      "path": "/:version/:sport/commentaries/fixtures/:fixtureId",
+      "folder": "Football / Commentaries",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Expected Lineup by Team ID",
+      "method": "GET",
+      "path": "/:version/:sport/expected-lineups/teams/:teamId",
+      "folder": "Football / Premium Expected Lineups",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Expected Lineups by Player ID",
+      "method": "GET",
+      "path": "/:version/:sport/expected-lineups/players/:playerId",
+      "folder": "Football / Premium Expected Lineups",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Available Match Facts",
+      "method": "GET",
+      "path": "/:version/:sport/match-facts",
+      "folder": "Football / Match Facts - beta",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Match Facts by Fixture ID",
+      "method": "GET",
+      "path": "/:version/:sport/match-facts/:fixtureId",
+      "folder": "Football / Match Facts - beta",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Match Facts by Date Range",
+      "method": "GET",
+      "path": "/:version/:sport/match-facts/fixtures/between/:startDate/:endDate",
+      "folder": "Football / Match Facts - beta",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Match Facts by League ID",
+      "method": "GET",
+      "path": "/:version/:sport/match-facts/leagues/:leagueId",
+      "folder": "Football / Match Facts - beta",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All available TOTWs",
+      "method": "GET",
+      "path": "/:version/:sport/team-of-the-week",
+      "folder": "Football / Team Of the Week (ToTW) - beta",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "TOTW by Round ID",
+      "method": "GET",
+      "path": "/:version/:sport/team-of-the-week/rounds/:roundId",
+      "folder": "Football / Team Of the Week (ToTW) - beta",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Latest TOTW by League ID",
+      "method": "GET",
+      "path": "/:version/:sport/team-of-the-week/leagues/:leagueId/latest",
+      "folder": "Football / Team Of the Week (ToTW) - beta",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "My Enrichments",
+      "method": "GET",
+      "path": "/:version/my/enrichments",
+      "folder": "My / MySportmonks",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "My Resources",
+      "method": "GET",
+      "path": "/:version/my/resources",
+      "folder": "My / MySportmonks",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "My Leagues",
+      "method": "GET",
+      "path": "/:version/my/leagues",
+      "folder": "My / MySportmonks",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "My Usage",
+      "method": "GET",
+      "path": "/:version/my/usage",
+      "folder": "My / MySportmonks",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Markets",
+      "method": "GET",
+      "path": "/:version/odds/markets",
+      "folder": "Odds / Markets",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Premium Markets",
+      "method": "GET",
+      "path": "/:version/odds/markets/premium",
+      "folder": "Odds / Markets",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Market by ID",
+      "method": "GET",
+      "path": "/:version/odds/markets/:marketId",
+      "folder": "Odds / Markets",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Market by Search",
+      "method": "GET",
+      "path": "/:version/odds/markets/search/:name",
+      "folder": "Odds / Markets",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Bookmakers",
+      "method": "GET",
+      "path": "/:version/odds/bookmakers/",
+      "folder": "Odds / Bookmakers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Premium Bookmakers",
+      "method": "GET",
+      "path": "/:version/odds/bookmakers/premium",
+      "folder": "Odds / Bookmakers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Bookmaker by ID",
+      "method": "GET",
+      "path": "/:version/odds/bookmakers/:bookmakerId",
+      "folder": "Odds / Bookmakers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Bookmaker by Search",
+      "method": "GET",
+      "path": "/:version/odds/bookmakers/search/:name",
+      "folder": "Odds / Bookmakers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Bookmaker by Fixture ID",
+      "method": "GET",
+      "path": "/:version/odds/bookmakers/fixtures/:fixtureId",
+      "folder": "Odds / Bookmakers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Bookmaker Mapping by Fixture ID",
+      "method": "GET",
+      "path": "/:version/odds/bookmakers/fixtures/:fixtureId/mapping",
+      "folder": "Odds / Bookmakers",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Pre-match Odds",
+      "method": "GET",
+      "path": "/:version/:sport/odds/pre-match",
+      "folder": "Odds / Standard Odds Feed / Pre-match Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Pre-match Odds by Fixture ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/pre-match/fixtures/:fixtureId",
+      "folder": "Odds / Standard Odds Feed / Pre-match Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Pre-match Odds by Fixture and Bookmaker ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/pre-match/fixtures/:fixtureId/bookmakers/:bookmakerId",
+      "folder": "Odds / Standard Odds Feed / Pre-match Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Pre-match Odds by Fixture and Market ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/pre-match/fixtures/:fixtureId/markets/:marketId",
+      "folder": "Odds / Standard Odds Feed / Pre-match Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Last Updated Pre-match Odds",
+      "method": "GET",
+      "path": "/:version/:sport/odds/pre-match/latest",
+      "folder": "Odds / Standard Odds Feed / Pre-match Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Inplay Odds",
+      "method": "GET",
+      "path": "/:version/:sport/odds/inplay",
+      "folder": "Odds / Standard Odds Feed / Inplay Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Inplay Odds by Fixture ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/inplay/fixtures/:fixtureId",
+      "folder": "Odds / Standard Odds Feed / Inplay Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Inplay Odds by Fixture and Bookmaker ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/inplay/fixtures/:fixtureId/bookmakers/:bookmakerId",
+      "folder": "Odds / Standard Odds Feed / Inplay Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Inplay Odds by Fixture and Market ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/inplay/fixtures/:fixtureId/markets/:marketId",
+      "folder": "Odds / Standard Odds Feed / Inplay Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Latest Updated Inplay Odds",
+      "method": "GET",
+      "path": "/:version/:sport/odds/inplay/latest",
+      "folder": "Odds / Standard Odds Feed / Inplay Odds",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Premium Odds",
+      "method": "GET",
+      "path": "/:version/:sport/odds/premium",
+      "folder": "Odds / Premium Odds Feed",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Premium Odds by Fixture ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/premium/fixtures/:fixtureId",
+      "folder": "Odds / Premium Odds Feed",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Premium Odds by Fixture and Bookmaker ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/premium/fixtures/:fixtureId/bookmakers/:bookmakerId",
+      "folder": "Odds / Premium Odds Feed",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Premium Odds by Fixture and Market ID",
+      "method": "GET",
+      "path": "/:version/:sport/odds/premium/fixtures/:fixtureId/markets/:marketId",
+      "folder": "Odds / Premium Odds Feed",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Updated Premium Odds Between Time Range",
+      "method": "GET",
+      "path": "/:version/:sport/odds/premium/updated/between/:from/:to",
+      "folder": "Odds / Premium Odds Feed",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "Updated Historical Odds Between Time Range",
+      "method": "GET",
+      "path": "/:version/:sport/odds/premium/history/updated/between/:from/:to",
+      "folder": "Odds / Premium Odds Feed",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    },
+    {
+      "name": "All Historical Odds",
+      "method": "GET",
+      "path": "/:version/:sport/odds/premium/history",
+      "folder": "Odds / Premium Odds Feed",
+      "queryKeys": [],
+      "supports": {
+        "include": false,
+        "select": false,
+        "filters": false,
+        "sortBy": false
+      }
+    }
+  ]
+}
