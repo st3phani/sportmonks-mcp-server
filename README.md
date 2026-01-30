@@ -3,6 +3,10 @@
 ## Overview
 This project provides sportmonks-mcp-server, a Node/TypeScript MCP Server that exposes the Sportmonks Football API v3 and Football Widgets so you can build backend applications on top of the REST APIs and widget embeds. The goal is to make all API endpoints available via MCP tools while supporting widget discovery and embed workflows.
 
+## Official links
+- Docs: https://docs.sportmonks.com/v3
+- Website: https://www.sportmonks.com
+
 ## Scope
 We expose the full endpoint catalog listed in the official API v3 endpoints index (e.g., livescores, fixtures, leagues, seasons, statistics, schedules, stages, rounds, standings, teams, players, squads, match facts, rankings, coaches, referees, transfers, venues, TV stations, xG, predictions, odds feeds, markets, bookmakers, news, rivals, commentaries, and more). The official Postman collection is the reference for the complete, up-to-date endpoint list.
 
